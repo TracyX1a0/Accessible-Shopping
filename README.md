@@ -1,21 +1,14 @@
-# The Role of Sensory Marketing in Enhancing the Shopping Experience of People with Disabilities
+# Sensory Marketing for Accessible Shopping
 
-**China Thinks Big · National finalist**
-
-[Read the survey report (PDF, in Chinese)](CTB-Sensory-Marketing.pdf)
-
-## Research question
-
-How do visual, auditory and tactile cues affect the ability of shoppers with disabilities to navigate a store and find product information?
+Team Researcher and Data Analyst — China Thinks Big National Final | October 2024–February 2025
 
 ## My contribution
 
-I helped design a survey about shopping experiences and analyzed responses with my team. We combined questionnaire results with interviews to identify obstacles that shoppers encountered in malls.
+- Contributed to survey design and interpretation of 100+ responses about shopping experiences and sensory needs among people with disabilities.
+- Translated findings into recommendations for clearer signage, navigation support, accessible information, and retail design. Our team reached the China Thinks Big national final.
 
-## What we learned
+## Materials
 
-Respondents highlighted the importance of clear navigation, a comfortable environment and access to staff assistance. Our recommendations included more legible signs, accessible product information and dedicated rest areas. The study describes shoppers' reported experiences and preferences. It did not test the effect of redesigning a store.
-
----
+- [Research report (PDF)](CTB-Sensory-Marketing.pdf)
 
 [View all projects](https://github.com/TracyX1a0)
