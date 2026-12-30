@@ -1,8 +1,10 @@
 # Sensory Marketing for Accessible Shopping
 
-China Thinks Big · National Final · October 2024–February 2025
+China Thinks Big · National Final
 
-A survey and interview study of shopping experiences and sensory needs among people with disabilities. The report discusses clearer signage, navigation support, staff assistance and accessible facilities.
+The research combines questionnaires and interviews to examine shopping preferences, sensory needs and barriers among people with disabilities.
+
+It considers visual, auditory and tactile aspects of retail environments. Respondents emphasized clearer navigation signs, a comfortable environment and assistance from staff. The report recommends accessible facilities, product information and dedicated rest areas (abstract, PDF p. 2).
 
 - [Research report (PDF, Chinese)](CTB-Sensory-Marketing.pdf)
 
